@@ -12,7 +12,6 @@ class Solution {
                         list.add(k);
 
 
-                        Collections.sort(list);
 
                         ans.add(list);
                     }
