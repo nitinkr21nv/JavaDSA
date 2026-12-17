@@ -40,4 +40,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/nitinkr21nv/JavaDSA/tree/master/0852-peak-index-in-a-mountain-array) |
+## String
+|  |
+| ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/nitinkr21nv/JavaDSA/tree/master/1844-replace-all-digits-with-characters) |
 <!---LeetCode Topics End-->
