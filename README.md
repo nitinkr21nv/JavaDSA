@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/nitinkr21nv/JavaDSA/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/nitinkr21nv/JavaDSA/tree/master/0033-search-in-rotated-sorted-array) |
+| [0054-spiral-matrix](https://github.com/nitinkr21nv/JavaDSA/tree/master/0054-spiral-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/nitinkr21nv/JavaDSA/tree/master/0560-subarray-sum-equals-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/nitinkr21nv/JavaDSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [2367-number-of-arithmetic-triplets](https://github.com/nitinkr21nv/JavaDSA/tree/master/2367-number-of-arithmetic-triplets) |
@@ -44,4 +45,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/nitinkr21nv/JavaDSA/tree/master/1844-replace-all-digits-with-characters) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/nitinkr21nv/JavaDSA/tree/master/0054-spiral-matrix) |
+## Simulation
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/nitinkr21nv/JavaDSA/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
