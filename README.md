@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/nitinkr21nv/JavaDSA/tree/master/0088-merge-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/nitinkr21nv/JavaDSA/tree/master/0560-subarray-sum-equals-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/nitinkr21nv/JavaDSA/tree/master/0852-peak-index-in-a-mountain-array) |
+| [1572-matrix-diagonal-sum](https://github.com/nitinkr21nv/JavaDSA/tree/master/1572-matrix-diagonal-sum) |
 | [2367-number-of-arithmetic-triplets](https://github.com/nitinkr21nv/JavaDSA/tree/master/2367-number-of-arithmetic-triplets) |
 ## Binary Search
 |  |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/nitinkr21nv/JavaDSA/tree/master/0054-spiral-matrix) |
+| [1572-matrix-diagonal-sum](https://github.com/nitinkr21nv/JavaDSA/tree/master/1572-matrix-diagonal-sum) |
 ## Simulation
 |  |
 | ------- |
