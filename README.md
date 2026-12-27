@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0443-string-compression](https://github.com/nitinkr21nv/JavaDSA/tree/master/0443-string-compression) |
 | [1844-replace-all-digits-with-characters](https://github.com/nitinkr21nv/JavaDSA/tree/master/1844-replace-all-digits-with-characters) |
+| [3894-traffic-signal-color](https://github.com/nitinkr21nv/JavaDSA/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
@@ -63,4 +64,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/nitinkr21nv/JavaDSA/tree/master/0054-spiral-matrix) |
+| [3894-traffic-signal-color](https://github.com/nitinkr21nv/JavaDSA/tree/master/3894-traffic-signal-color) |
+## Math
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/nitinkr21nv/JavaDSA/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
