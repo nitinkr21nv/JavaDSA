@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/nitinkr21nv/JavaDSA/tree/master/0560-subarray-sum-equals-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/nitinkr21nv/JavaDSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1572-matrix-diagonal-sum](https://github.com/nitinkr21nv/JavaDSA/tree/master/1572-matrix-diagonal-sum) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/nitinkr21nv/JavaDSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2367-number-of-arithmetic-triplets](https://github.com/nitinkr21nv/JavaDSA/tree/master/2367-number-of-arithmetic-triplets) |
 ## Binary Search
 |  |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/nitinkr21nv/JavaDSA/tree/master/0560-subarray-sum-equals-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/nitinkr21nv/JavaDSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2367-number-of-arithmetic-triplets](https://github.com/nitinkr21nv/JavaDSA/tree/master/2367-number-of-arithmetic-triplets) |
 ## Enumeration
 |  |
@@ -53,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0443-string-compression](https://github.com/nitinkr21nv/JavaDSA/tree/master/0443-string-compression) |
 | [1844-replace-all-digits-with-characters](https://github.com/nitinkr21nv/JavaDSA/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/nitinkr21nv/JavaDSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/nitinkr21nv/JavaDSA/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
@@ -69,4 +72,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/nitinkr21nv/JavaDSA/tree/master/3894-traffic-signal-color) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/nitinkr21nv/JavaDSA/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
