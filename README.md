@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/nitinkr21nv/JavaDSA/tree/master/0560-subarray-sum-equals-k) |
+| [1796-second-largest-digit-in-a-string](https://github.com/nitinkr21nv/JavaDSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/nitinkr21nv/JavaDSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2367-number-of-arithmetic-triplets](https://github.com/nitinkr21nv/JavaDSA/tree/master/2367-number-of-arithmetic-triplets) |
 ## Enumeration
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0443-string-compression](https://github.com/nitinkr21nv/JavaDSA/tree/master/0443-string-compression) |
+| [1796-second-largest-digit-in-a-string](https://github.com/nitinkr21nv/JavaDSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/nitinkr21nv/JavaDSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/nitinkr21nv/JavaDSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/nitinkr21nv/JavaDSA/tree/master/3894-traffic-signal-color) |
